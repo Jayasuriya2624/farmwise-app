@@ -251,7 +251,7 @@ const NotifBell = ({ hasUnread, onClick }) => {
   // Ring once on mount if unread
   useEffect(() => {
     if (hasUnread) setTimeout(ring, 500);
-  }, []);
+}, [hasUnread]);
 
   // Ring every 7s while there are unread notifications
   useEffect(() => {
